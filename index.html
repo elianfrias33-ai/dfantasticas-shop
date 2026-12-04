@@ -251,14 +251,15 @@ a{text-decoration:none;color:inherit}
 .cart-wa-btn:hover{background:#1DA851;transform:scale(1.02)}
 
 /* FOOTER */
-.footer{padding:48px 0 28px;border-top:1px solid var(--mist)}
-.foot-top{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:16px}
-.foot-brand{font-family:var(--serif);font-size:1rem;letter-spacing:-.01em;font-weight:400}
-.foot-brand em{font-style:italic;color:var(--accent)}
+.footer{background:var(--carbon);border-top:1px solid rgba(255,255,255,.06);padding:0}
+.foot-brand-wrap{padding:64px 24px;text-align:center}
+.foot-logo{font-family:var(--serif);font-size:clamp(3rem,8vw,5rem);font-weight:400;letter-spacing:-.03em;color:var(--accent);opacity:.35;line-height:1}
+.foot-bottom{display:flex;align-items:center;justify-content:space-between;padding:20px 32px;border-top:1px solid rgba(255,255,255,.06);font-size:.65rem;color:rgba(255,255,255,.45);flex-wrap:wrap;gap:12px}
+.foot-bottom a{color:rgba(255,255,255,.45);text-decoration:none;transition:color .2s}
+.foot-bottom a:hover{color:#fff}
 .foot-links{display:flex;gap:20px}
-.foot-links a{font-size:.65rem;color:var(--zinc);letter-spacing:.02em;transition:color .2s;font-weight:500}
-.foot-links a:hover{color:var(--accent)}
-.foot-copy{width:100%;text-align:center;font-size:.6rem;color:var(--ash);margin-top:32px;padding-top:20px;border-top:1px solid var(--mist)}
+.foot-links a{font-size:.65rem;letter-spacing:.02em;font-weight:500}
+.foot-back{margin-left:auto;font-size:.65rem;letter-spacing:.02em;font-weight:500}
 
 /* WHATSAPP FAB */
 .wa{position:fixed;bottom:max(20px,env(safe-area-inset-bottom,0px));right:max(20px,env(safe-area-inset-right,0px));z-index:90;width:52px;height:52px;border-radius:9999px;background:#25D366;display:flex;align-items:center;justify-content:center;box-shadow:0 4px 16px rgba(37,211,102,.25);transition:transform .3s var(--ease-spring);cursor:pointer}
@@ -299,6 +300,7 @@ a{text-decoration:none;color:inherit}
   .services-grid,.testi-grid{grid-template-columns:1fr}
   .map-frame{min-height:360px}
   .map-embed{min-height:360px}
+  .foot-bottom{flex-direction:column;gap:16px;text-align:center}
 }
 @media(prefers-reduced-motion:reduce){
   *,*::before,*::after{animation-duration:.01ms !important;animation-iteration-count:1 !important;transition-duration:.01ms !important}
@@ -503,18 +505,19 @@ a{text-decoration:none;color:inherit}
 </main>
 
 <footer class="footer">
-<div class="wrap">
-  <div class="foot-top">
-    <div class="foot-brand">D<em>fantasticas</em> Shop</div>
+  <div class="foot-brand-wrap">
+    <div class="foot-logo">Dfantasticas</div>
+  </div>
+  <div class="foot-bottom">
+    <p>&copy; 2025 Dfantasticas Shop. Sabana Perdida, Santo Domingo Norte.</p>
     <div class="foot-links">
       <a href="#coleccion">Coleccion</a>
       <a href="#nosotras">Nosotras</a>
       <a href="https://wa.me/message/MWPETOPCAJELH1" target="_blank" rel="noopener">WhatsApp</a>
       <a href="https://www.instagram.com/dfantasticas__shop/" target="_blank" rel="noopener">Instagram</a>
     </div>
+    <a href="#" class="foot-back">Volver arriba ↑</a>
   </div>
-  <p class="foot-copy">Carretera la victoria #505, Sabana Perdida, Santo Domingo Norte &middot; &copy; 2025 Dfantasticas Shop</p>
-</div>
 </footer>
 
 <a href="https://wa.me/message/MWPETOPCAJELH1" target="_blank" rel="noopener" class="wa" aria-label="WhatsApp">
